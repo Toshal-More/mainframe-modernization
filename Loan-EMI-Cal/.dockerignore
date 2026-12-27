@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+.git/
+tests/
+Cobol_src/loan_emi_cal
+*.xlsx
+*.png
